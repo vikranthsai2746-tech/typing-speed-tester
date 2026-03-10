@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Typing Speed Tester</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⌨ Typing Speed Tester</h1>
+
+<input id="name" placeholder="Enter your name">
+
+<div id="progress-bar">
+<div id="progress"></div>
+</div>
+
+<div id="text-display"></div>
+
+<textarea 
+id="text-input" 
+placeholder="Start typing here..." 
+disabled></textarea>
+
+<div class="stats">
+
+<div>
+<p>Time</p>
+<span id="time">60</span>
+</div>
+
+<div>
+<p>WPM</p>
+<span id="wpm">0</span>
+</div>
+
+<div>
+<p>Accuracy</p>
+<span id="accuracy">100%</span>
+</div>
+
+</div>
+
+<button onclick="startTest()">Start Test</button>
+
+<h2>Leaderboard</h2>
+
+<h2>Speed Graph</h2>
+<canvas id="speedChart" height="120"></canvas>
+
+<button onclick="resetLeaderboard()">Clear Leaderboard</button>
+
+<ul id="leaderboard"></ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
